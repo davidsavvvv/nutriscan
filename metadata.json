@@ -1,0 +1,6 @@
+{
+  "name": "NutriScan",
+  "description": "Analyse nutritionnelle par photo avec IA",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
